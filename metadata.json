@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 企业数字化管理系统",
+  "description": "基于Vue 2和Element UI的企业端数字化工作台，集成数据大屏、工作审批、日程、日志心得及应用集成中心。",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
